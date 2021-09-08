@@ -7,3 +7,4 @@ Photo desktop allows you to display your photo's as a desktop background.
 You can easily brows through your photos on a quiet moment.
 
 ## Configuration
+Refresh time
